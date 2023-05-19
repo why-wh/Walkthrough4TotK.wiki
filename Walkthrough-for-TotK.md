@@ -3,17 +3,17 @@ This wiki is establishing, for TotK!
 In the beginning, it will contain main plot, outfits, pratical material, maps, unmissable side quest, skills，tips and some bugs.
 Wecome everyone to contribute!
 
-\> main plot
+\> main plot (Wait to be edited)
 
-\> outfits
+\> outfits (Wait to be edited)
 
-\> pratical material
+\> pratical material (Wait to be edited)
 
-\> maps
+\> maps (Wait to be edited)
 
-\> unmissable side quest
+\> unmissable side quest (Wait to be edited)
 
-\> skills
+\> skills (Wait to be edited)
 
 \> bugs (Wait to be edited)
 
